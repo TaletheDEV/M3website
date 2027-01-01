@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f2eb">
-  <meta name="description" content="Campus essentials from M3 Group Holdings for Copperbelt University students (ba monk naba moma): Crocs, slides, men's and women's perfumes, Nakonde rice, and room goods.">
+  <meta name="description" content="Campus essentials from M3 Group Holdings for Copperbelt University students (ba monk naba moma): Crocs, slides, phone cases, LED lights, perfumes, and room goods.">
   <title>M3 Group Holdings — CBU essentials, sorted</title>
   <style>
     :root {
@@ -82,6 +82,7 @@
       font-size: 12px;
       font-weight: 800;
     }
+    .brand-logo { width: 150px; height: 46px; border-radius: 3px; object-fit: cover; object-position: center; }
     .nav-links { display: flex; align-items: center; gap: 32px; }
     .nav-links a { color: #526158; font-size: 13px; font-weight: 600; }
     .nav-links a:hover { color: var(--coral); }
@@ -312,7 +313,7 @@
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
     }
-    .category-list { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+    .category-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
     .category {
       display: flex;
       align-items: center;
@@ -389,6 +390,22 @@
       height: 100%;
       object-fit: cover;
     }
+    .gallery-trigger {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      z-index: 2;
+      min-height: 36px;
+      padding: 0 12px;
+      border: 1px solid rgba(255,255,255,.75);
+      border-radius: 5px;
+      background: rgba(32,39,34,.82);
+      color: white;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .gallery-trigger:hover { background: var(--green-dark); }
     .product:hover .product-image::before { transform: scale(1.05); }
     .product-emoji { font-size: 77px; filter: drop-shadow(0 13px 10px rgba(42,45,34,.13)); transition: transform .35s; }
     .product:hover .product-emoji { transform: translateY(-5px) rotate(-5deg); }
@@ -415,6 +432,40 @@
     .product-availability { margin: 9px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
     .product-order { width:100%; min-height:44px; margin-top:auto; padding-inline:12px; }
     .catalogue-status { grid-column: 1 / -1; color: var(--muted); font-size: 13px; }
+    .gallery-dialog {
+      width: min(760px, calc(100% - 28px));
+      max-height: 90vh;
+      max-height: 90dvh;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--white);
+      color: var(--ink);
+    }
+    .gallery-dialog::backdrop { background: rgba(18,28,22,.78); }
+    .gallery-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+    .gallery-header h2 { margin: 0; font-size: 20px; }
+    .gallery-close, .gallery-step {
+      display: grid;
+      width: 40px;
+      height: 40px;
+      flex: 0 0 auto;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: white;
+      color: var(--ink);
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .gallery-preview { display: grid; grid-template-columns: 40px minmax(0, 1fr) 40px; align-items: center; gap: 12px; }
+    .gallery-preview > img { width: 100%; max-height: min(50vh, 500px); object-fit: contain; background: var(--paper); }
+    .gallery-count { margin: 12px 0; color: var(--muted); text-align: center; font-size: 12px; }
+    .gallery-thumbnails { display: grid; grid-template-columns: repeat(auto-fit, minmax(64px, 1fr)); gap: 8px; max-height: 122px; overflow-y: auto; }
+    .gallery-thumbnail { height: 78px; padding: 3px; border: 1px solid var(--line); border-radius: 5px; background: white; cursor: pointer; }
+    .gallery-thumbnail[aria-pressed="true"] { border: 2px solid var(--green); }
+    .gallery-thumbnail img { width: 100%; height: 100%; object-fit: cover; }
+    :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
     .more-goods {
       display: flex;
       align-items: center;
@@ -533,7 +584,7 @@
       .hero-art { min-height: 360px; }
       .products { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
       .product-image { min-height: 255px; }
-      .category-list { grid-template-columns: repeat(3, 1fr); }
+      .category-list { grid-template-columns: repeat(2, 1fr); }
       .nav-links { gap: 18px; }
       .story-copy { padding: 35px; }
     }
@@ -542,6 +593,7 @@
       .announcement { font-size: 10px; }
       .nav { min-height: 66px; }
       .brand { font-size: 16px; }
+      .brand-logo { width: 132px; height: 41px; }
       .menu-toggle { display: grid; place-items: center; }
       .nav-cta { display: none; }
       .nav-links {
@@ -602,7 +654,7 @@
   <div class="announcement"><strong>Copperbelt University</strong> Essentials for ba monk naba moma, all in one place.</div>
   <header>
     <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#" aria-label="M3 Group Holdings home"><span class="brand-mark" aria-hidden="true">M3</span>M3 Group Holdings</a>
+      <a class="brand" href="#" aria-label="M3 Group Holdings home"><img class="brand-logo" src="images/products/m3-logo.jpeg" alt="M3 Group Holdings"></a>
       <div class="nav-links" id="nav-links">
         <a href="#shop">Shop</a>
         <a href="#story">Our story</a>
@@ -618,7 +670,7 @@
       <div class="hero-copy">
         <span class="eyebrow">For the Copperbelt University crowd</span>
         <h1 id="hero-title">Campus life.<br><em>Sorted.</em></h1>
-        <p>From Crocs and slides for class or casual hangs to men's and women's perfumes, Nakonde rice, and room goods, M3 brings campus essentials together for ba monk naba moma at CBU.</p>
+        <p>From Crocs and slides for class or casual hangs to Phone Cases, LED Lights, men's and women's perfumes, and room goods, M3 brings campus essentials together for ba monk naba moma at CBU.</p>
         <div class="hero-actions">
           <a class="button" href="#shop">Shop the essentials <span aria-hidden="true">→</span></a>
           <a class="text-link" href="#story">About M3 <span aria-hidden="true">↗</span></a>
@@ -643,8 +695,7 @@
         <a class="category" href="#shop" data-category-link="crocs-slides"><span class="category-icon" aria-hidden="true">👟</span><span><strong>Crocs & slides</strong><small>Casual days and hangs</small></span></a>
         <a class="category" href="#shop" data-category-link="mats"><span class="category-icon" aria-hidden="true">🧶</span><span><strong>Mats & room decor</strong><small>Make your room yours</small></span></a>
         <a class="category" href="#shop" data-category-link="perfumes"><span class="category-icon" aria-hidden="true">🧴</span><span><strong>Perfumes</strong><small>For him and her</small></span></a>
-        <a class="category" href="#shop" data-category-link="nakonde-rice"><span class="category-icon" aria-hidden="true">🌾</span><span><strong>Nakonde rice</strong><small>Keep the kitchen sorted</small></span></a>
-        <a class="category" href="#other-goods"><span class="category-icon" aria-hidden="true">＋</span><span><strong>Other goods</strong><small>Ask about what you need</small></span></a>
+        <a class="category" href="#shop" data-category-link="goods"><span class="category-icon" aria-hidden="true">📱</span><span><strong>Goods & accessories</strong><small>Cases and LED lights</small></span></a>
       </div>
     </section>
 
@@ -663,9 +714,9 @@
         <div>
           <span class="eyebrow">Looking for something else?</span>
           <h3 id="more-goods-title">Ask us about other goods.</h3>
-          <p>Our website only shows a few of the things we offer. Message us with what you need and we’ll confirm availability with you.</p>
+          <p>Looking for Phone Cases, LED Lights, or something else? Message us with what you need and we’ll confirm availability with you.</p>
         </div>
-        <a class="button" href="https://wa.me/260972782404?text=Hi%20M3%2C%20I%27m%20ba%20monk%20naba%20moma%20at%20CBU%20looking%20for%20something%20not%20listed%20on%20your%20website.%20Do%20you%20have%20it%20available%3F">Ask on WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="button" href="https://wa.me/260761303022?text=Hi%20M3%2C%20I%27m%20ba%20monk%20naba%20moma%20at%20CBU%20looking%20for%20something%20not%20listed%20on%20your%20website.%20Do%20you%20have%20it%20available%3F">Ask on WhatsApp <span aria-hidden="true">↗</span></a>
       </aside>
     </section>
 
@@ -687,10 +738,10 @@
       <div>
         <span class="eyebrow">M3 / Copperbelt University</span>
         <h2 id="contact-title">Need something for your setup?</h2>
-        <p>Ask about Crocs and slide sizes, colors, perfume types and quantities, floor and monk mats, paintings, or Nakonde rice.</p>
+        <p>Ask about Crocs and slide sizes, Phone Cases, LED Lights, perfume types and quantities, floor and monk mats, or room painting.</p>
       </div>
       <div class="contact-options" aria-label="Contact M3 Group Holdings">
-        <a class="contact-option primary" href="https://wa.me/260972782404" target="_blank" rel="noopener noreferrer">WhatsApp: +260 972 782 404 <span aria-hidden="true">↗</span></a>
+        <a class="contact-option primary" href="https://wa.me/260761303022" target="_blank" rel="noopener noreferrer">WhatsApp: +260 761 303 022 <span aria-hidden="true">↗</span></a>
         <a class="contact-option" href="tel:+260761303022">Call: +260 761 303 022</a>
         <a class="contact-option" href="tel:+260766988295">Call: +260 766 988 295</a>
       </div>
@@ -699,17 +750,36 @@
 
   <footer>
     <div class="footer-main wrap">
-      <a class="brand" href="#" aria-label="M3 Group Holdings home"><span class="brand-mark" aria-hidden="true">M3</span>M3 Group Holdings</a>
+      <a class="brand" href="#" aria-label="M3 Group Holdings home"><img class="brand-logo" src="images/products/m3-logo.jpeg" alt="M3 Group Holdings"></a>
       <p>Campus essentials. Sorted.</p>
       <div class="footer-links"><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#contact">Contact</a></div>
     </div>
     <div class="footer-bottom wrap">© <span id="year"></span> M3 Group Holdings · Copperbelt University, Kitwe.</div>
   </footer>
+  <dialog class="gallery-dialog" id="product-gallery" aria-labelledby="gallery-title">
+    <div class="gallery-header">
+      <h2 id="gallery-title">Crocs photos</h2>
+      <button class="gallery-close" type="button" aria-label="Close photo gallery">×</button>
+    </div>
+    <div class="gallery-preview">
+      <button class="gallery-step" id="gallery-previous" type="button" aria-label="Previous photo">‹</button>
+      <img id="gallery-image" alt="">
+      <button class="gallery-step" id="gallery-next" type="button" aria-label="Next photo">›</button>
+    </div>
+    <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
+    <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="Choose a Crocs photo"></div>
+  </dialog>
   <script>
     const menuToggle = document.querySelector(".menu-toggle");
     const navLinks = document.querySelector("#nav-links");
     const filterContainer = document.querySelector("#product-filters");
     const productContainer = document.querySelector("#products");
+    const galleryDialog = document.querySelector("#product-gallery");
+    const galleryImage = document.querySelector("#gallery-image");
+    const galleryCount = document.querySelector("#gallery-count");
+    const galleryThumbnails = document.querySelector("#gallery-thumbnails");
+    let activeGallery = [];
+    let activeGalleryIndex = 0;
 
     function slugify(value) {
       return value.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -722,11 +792,45 @@
       return element;
     }
 
+    function showGalleryImage(index) {
+      if (!activeGallery.length) return;
+      activeGalleryIndex = (index + activeGallery.length) % activeGallery.length;
+      galleryImage.src = activeGallery[activeGalleryIndex];
+      galleryImage.alt = `Crocs photo ${activeGalleryIndex + 1} of ${activeGallery.length}`;
+      galleryCount.textContent = `Photo ${activeGalleryIndex + 1} of ${activeGallery.length}`;
+      galleryThumbnails.querySelectorAll(".gallery-thumbnail").forEach((thumbnail, thumbnailIndex) => {
+        thumbnail.setAttribute("aria-pressed", String(thumbnailIndex === activeGalleryIndex));
+      });
+    }
+
+    function openProductGallery(images) {
+      activeGallery = images.filter((imagePath) => typeof imagePath === "string" && imagePath.length > 0);
+      if (!activeGallery.length) return;
+
+      galleryThumbnails.replaceChildren();
+      activeGallery.forEach((imagePath, index) => {
+        const thumbnail = makeElement("button", "gallery-thumbnail");
+        thumbnail.type = "button";
+        thumbnail.setAttribute("aria-label", `View Crocs photo ${index + 1}`);
+        thumbnail.setAttribute("aria-pressed", "false");
+        const image = makeElement("img");
+        image.src = imagePath;
+        image.alt = "";
+        image.loading = "lazy";
+        thumbnail.append(image);
+        thumbnail.addEventListener("click", () => showGalleryImage(index));
+        galleryThumbnails.append(thumbnail);
+      });
+      showGalleryImage(0);
+      galleryDialog.showModal();
+    }
+
     function renderProduct(product) {
       const article = makeElement("article", "product");
       article.dataset.category = slugify(product.category);
       const imagePanel = makeElement("div", "product-image");
       imagePanel.style.setProperty("--tone", /^#[0-9a-f]{6}$/i.test(product.tone) ? product.tone : "#e6ded2");
+      const galleryImages = Array.isArray(product.images) ? product.images : [];
 
       if (product.badge) imagePanel.append(makeElement("span", "badge", product.badge));
       if (product.image) {
@@ -740,6 +844,13 @@
         imagePanel.append(image);
       } else {
         imagePanel.append(makeElement("span", "product-emoji", product.emoji || "🛍️"));
+      }
+      if (galleryImages.length) {
+        const galleryTrigger = makeElement("button", "gallery-trigger", `View ${galleryImages.length} photos`);
+        galleryTrigger.type = "button";
+        galleryTrigger.setAttribute("aria-label", `View ${galleryImages.length} Crocs photos`);
+        galleryTrigger.addEventListener("click", () => openProductGallery(galleryImages));
+        imagePanel.append(galleryTrigger);
       }
 
       const details = makeElement("div", "product-details");
@@ -769,7 +880,7 @@
       }
                   const orderMessage = "Hi M3, I'm interested in " + product.name + ". Please confirm the price (" + (product.price || "price on request") + ") and availability. My preferred size, color/type, and quantity: ";
       const orderLink = makeElement("a", "button product-order", "Order on WhatsApp");
-      orderLink.href = "https://wa.me/260972782404?text=" + encodeURIComponent(orderMessage);
+      orderLink.href = "https://wa.me/260761303022?text=" + encodeURIComponent(orderMessage);
       orderLink.target = "_blank";
       orderLink.rel = "noopener noreferrer";
       orderLink.setAttribute("aria-label", "Ask about " + product.name + " on WhatsApp");
@@ -828,6 +939,15 @@
     filterContainer.addEventListener("click", (event) => {
       const button = event.target.closest(".filter");
       if (button) setActiveFilter(button.dataset.filter);
+    });
+
+    galleryDialog.querySelector(".gallery-close").addEventListener("click", () => galleryDialog.close());
+    document.querySelector("#gallery-previous").addEventListener("click", () => showGalleryImage(activeGalleryIndex - 1));
+    document.querySelector("#gallery-next").addEventListener("click", () => showGalleryImage(activeGalleryIndex + 1));
+    galleryDialog.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      event.preventDefault();
+      galleryDialog.close();
     });
 
     document.querySelectorAll("[data-category-link]").forEach((link) => {

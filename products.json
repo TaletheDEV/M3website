@@ -8,7 +8,19 @@
       "price": "Ask for price",
       "tone": "#e6ded2",
       "emoji": "👟",
-      "image": "images/products/plastic-clogs.jpg",
+      "image": "images/products/crocs-01-cream.jpeg",
+      "imageAlt": "Cream Crocs",
+      "images": [
+        "images/products/crocs-01-cream.jpeg",
+        "images/products/crocs-02-brown.jpeg",
+        "images/products/crocs-03-black.jpeg",
+        "images/products/crocs-04-mixed-colors.jpeg",
+        "images/products/crocs-05-blue.jpeg",
+        "images/products/crocs-06-tan.jpeg",
+        "images/products/crocs-07-cream-detail.jpeg",
+        "images/products/crocs-08-ivory.jpeg",
+        "images/products/crocs-09-mixed-gravel.jpeg"
+      ],
       "variants": [],
       "optionsPrompt": "Ask us about available sizes, colors, and stock."
     },
@@ -107,16 +119,28 @@
       "optionsPrompt": "Ask us about available perfume types and quantities."
     },
     {
-      "name": "Nakonde Rice",
-      "category": "Nakonde Rice",
-      "description": "A pantry staple for meals at home or on campus",
-      "badge": "Kitchen staple",
+      "name": "Phone Cases",
+      "category": "Goods",
+      "description": "Everyday protection for your phone",
+      "badge": "Phone accessories",
       "price": "Ask for price",
-      "tone": "#dfe3d8",
-      "emoji": "🍚",
+      "tone": "#dce1d7",
+      "emoji": "📱",
       "image": "",
       "variants": [],
-      "optionsPrompt": "Ask us about available pack sizes and quantities."
+      "optionsPrompt": "Ask us which phone models and case styles are available."
+    },
+    {
+      "name": "LED Lights",
+      "category": "Goods",
+      "description": "Add a glow to your room or study setup",
+      "badge": "Room upgrade",
+      "price": "Ask for price",
+      "tone": "#e8e0d0",
+      "emoji": "💡",
+      "image": "",
+      "variants": [],
+      "optionsPrompt": "Ask us about available LED light styles and lengths."
     }
   ]
 }

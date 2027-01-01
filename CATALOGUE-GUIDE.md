@@ -26,6 +26,10 @@ Each product uses these fields:
   "tone": "#e6ded2",
    "emoji": "🛍️",
    "image": "images/products/product-photo.jpg",
+  "images": [
+     "images/products/product-photo.jpg",
+     "images/products/another-photo.jpg"
+  ],
    "variants": [
       { "size": "39", "color": "Black", "quantity": 2 }
    ],
@@ -34,9 +38,10 @@ Each product uses these fields:
 ```
 
 `name`, `category`, and `description` are required. `badge`, `price`, `tone`,
-`emoji`, `image`, `variants`, and `optionsPrompt` are optional. If no image is
-supplied, the emoji is shown. The category filters on the site are created
-automatically from the catalogue.
+`emoji`, `image`, `images`, `variants`, and `optionsPrompt` are optional. If no
+image is supplied, the emoji is shown. The category filters on the site are
+created automatically from the catalogue. When `images` is supplied, the
+product card offers a photo gallery with thumbnails and previous/next controls.
 
 ## Set available sizes, colors, and quantities
 
@@ -71,7 +76,9 @@ M3 to confirm availability.
    Use a short filename with no spaces, such as `black-crocs.jpg`.
 3. Commit the photo to the `main` branch.
 4. Edit that product in `products.json` and set its `image` value to the exact
-   path, for example `"images/products/black-crocs.jpg"`.
+   path, for example `"images/products/black-crocs.jpg"`. For a photo gallery,
+   add all image paths to an `images` array and keep `image` set to the photo
+   used on the product card.
 5. Commit the JSON change. The image path and filename are case-sensitive.
 
 The repository and GitHub Pages site are public, so product details and photos
