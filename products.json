@@ -129,18 +129,6 @@
       "image": "",
       "variants": [],
       "optionsPrompt": "Ask us which phone models and case styles are available."
-    },
-    {
-      "name": "LED Lights",
-      "category": "Goods",
-      "description": "Add a glow to your room or study setup",
-      "badge": "Room upgrade",
-      "price": "Ask for price",
-      "tone": "#e8e0d0",
-      "emoji": "💡",
-      "image": "",
-      "variants": [],
-      "optionsPrompt": "Ask us about available LED light styles and lengths."
     }
   ]
 }
