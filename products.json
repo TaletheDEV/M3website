@@ -19,20 +19,27 @@
         "images/products/crocs-06-tan.jpeg",
         "images/products/crocs-07-cream-detail.jpeg",
         "images/products/crocs-08-ivory.jpeg",
-        "images/products/crocs-09-mixed-gravel.jpeg"
+        "images/products/crocs-09-mixed-gravel.jpeg",
+        "images/products/jibbitz-01.jpeg",
+        "images/products/jibbitz-02.jpeg"
       ],
       "variants": [],
       "optionsPrompt": "Ask us about available sizes, colors, and stock."
     },
     {
-      "name": "Slides",
+      "name": "Jibbitz",
       "category": "Crocs & slides",
-      "description": "Easy slip-ons for relaxed campus days and casual hangs",
-      "badge": "Casual wear",
+      "description": "Decorative charms to personalize Crocs and slides",
+      "badge": "Crocs accessories",
       "price": "Ask for price",
       "tone": "#dce1d7",
       "emoji": "🩴",
-      "image": "",
+      "image": "images/products/jibbitz-01.jpeg",
+      "imageAlt": "Jibbitz charms",
+      "images": [
+        "images/products/jibbitz-01.jpeg",
+        "images/products/jibbitz-02.jpeg"
+      ],
       "variants": [],
       "optionsPrompt": "Ask us about available sizes, colors, and stock."
     },

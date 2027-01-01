@@ -759,7 +759,7 @@
   </footer>
   <dialog class="gallery-dialog" id="product-gallery" aria-labelledby="gallery-title">
     <div class="gallery-header">
-      <h2 id="gallery-title">Crocs photos</h2>
+      <h2 id="gallery-title">Product photos</h2>
       <button class="gallery-close" type="button" aria-label="Close photo gallery">×</button>
     </div>
     <div class="gallery-preview">
@@ -768,7 +768,7 @@
       <button class="gallery-step" id="gallery-next" type="button" aria-label="Next photo">›</button>
     </div>
     <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
-    <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="Choose a Crocs photo"></div>
+    <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="Choose a product photo"></div>
   </dialog>
   <script>
     const menuToggle = document.querySelector(".menu-toggle");
@@ -781,6 +781,7 @@
     const galleryThumbnails = document.querySelector("#gallery-thumbnails");
     let activeGallery = [];
     let activeGalleryIndex = 0;
+    let activeGalleryName = "Product";
 
     function slugify(value) {
       return value.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -797,22 +798,25 @@
       if (!activeGallery.length) return;
       activeGalleryIndex = (index + activeGallery.length) % activeGallery.length;
       galleryImage.src = activeGallery[activeGalleryIndex];
-      galleryImage.alt = `Crocs photo ${activeGalleryIndex + 1} of ${activeGallery.length}`;
+      galleryImage.alt = `${activeGalleryName} photo ${activeGalleryIndex + 1} of ${activeGallery.length}`;
       galleryCount.textContent = `Photo ${activeGalleryIndex + 1} of ${activeGallery.length}`;
       galleryThumbnails.querySelectorAll(".gallery-thumbnail").forEach((thumbnail, thumbnailIndex) => {
         thumbnail.setAttribute("aria-pressed", String(thumbnailIndex === activeGalleryIndex));
       });
     }
 
-    function openProductGallery(images) {
+    function openProductGallery(images, productName) {
       activeGallery = images.filter((imagePath) => typeof imagePath === "string" && imagePath.length > 0);
       if (!activeGallery.length) return;
 
+      activeGalleryName = productName;
+      document.querySelector("#gallery-title").textContent = `${productName} photos`;
+      galleryThumbnails.setAttribute("aria-label", `Choose a ${productName} photo`);
       galleryThumbnails.replaceChildren();
       activeGallery.forEach((imagePath, index) => {
         const thumbnail = makeElement("button", "gallery-thumbnail");
         thumbnail.type = "button";
-        thumbnail.setAttribute("aria-label", `View Crocs photo ${index + 1}`);
+        thumbnail.setAttribute("aria-label", `View ${productName} photo ${index + 1}`);
         thumbnail.setAttribute("aria-pressed", "false");
         const image = makeElement("img");
         image.src = imagePath;
@@ -849,8 +853,8 @@
       if (galleryImages.length) {
         const galleryTrigger = makeElement("button", "gallery-trigger", `View ${galleryImages.length} photos`);
         galleryTrigger.type = "button";
-        galleryTrigger.setAttribute("aria-label", `View ${galleryImages.length} Crocs photos`);
-        galleryTrigger.addEventListener("click", () => openProductGallery(galleryImages));
+        galleryTrigger.setAttribute("aria-label", `View ${galleryImages.length} ${product.name} photos`);
+        galleryTrigger.addEventListener("click", () => openProductGallery(galleryImages, product.name));
         imagePanel.append(galleryTrigger);
       }
 
