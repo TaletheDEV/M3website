@@ -24,7 +24,9 @@
         "images/products/jibbitz-02.jpeg"
       ],
       "quantityUnit": "pairs",
-      "variants": [],
+      "variants": [
+        { "size": "9", "color": "Black", "quantity": 5 }
+      ],
       "optionsPrompt": "Ask us about available sizes, colors, and stock."
     },
     {
