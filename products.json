@@ -23,6 +23,7 @@
         "images/products/jibbitz-01.jpeg",
         "images/products/jibbitz-02.jpeg"
       ],
+      "quantityUnit": "pairs",
       "variants": [],
       "optionsPrompt": "Ask us about available sizes, colors, and stock."
     },
@@ -102,28 +103,28 @@
       "optionsPrompt": "Ask us about available LED light options and stock."
     },
     {
-      "name": "Men's Perfume",
+      "name": "Scents for him",
       "category": "Perfumes",
-      "description": "Find a fragrance that suits your style",
+      "description": "Find a fragrance made for him",
       "badge": "For him",
       "price": "Ask for price",
       "tone": "#e8e0d0",
       "emoji": "🧴",
       "image": "",
       "variants": [],
-      "optionsPrompt": "Ask us about available perfume types and quantities."
+      "optionsPrompt": "Ask us about available scents and quantities."
     },
     {
-      "name": "Women's Perfume",
+      "name": "Scents for her",
       "category": "Perfumes",
-      "description": "Explore fragrances for every mood and moment",
+      "description": "Explore fragrances made for her",
       "badge": "For her",
       "price": "Ask for price",
       "tone": "#e8dfd5",
       "emoji": "🌸",
       "image": "",
       "variants": [],
-      "optionsPrompt": "Ask us about available perfume types and quantities."
+      "optionsPrompt": "Ask us about available scents and quantities."
     },
     {
       "name": "Phone Cases",

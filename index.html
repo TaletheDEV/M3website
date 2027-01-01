@@ -670,7 +670,7 @@
       <div class="hero-copy">
         <span class="eyebrow">For the Copperbelt University crowd</span>
         <h1 id="hero-title">Campus life.<br><em>Sorted.</em></h1>
-        <p>From Crocs and slides for class or casual hangs to Phone Cases, LED Lights, men's and women's perfumes, and room goods, M3 brings campus essentials together for ba monk naba moma at CBU.</p>
+        <p>From Crocs and slides for class or casual hangs to Phone Cases, LED Lights, scents for him and her, and room goods, M3 brings campus essentials together for ba monk naba moma at CBU.</p>
         <div class="hero-actions">
           <a class="button" href="#shop">Shop the essentials <span aria-hidden="true">→</span></a>
           <a class="text-link" href="#story">About M3 <span aria-hidden="true">↗</span></a>
@@ -745,6 +745,7 @@
         <a class="contact-option primary" href="https://wa.me/260761303022" target="_blank" rel="noopener noreferrer">WhatsApp: +260 761 303 022 <span aria-hidden="true">↗</span></a>
         <a class="contact-option" href="tel:+260761303022">Call: +260 761 303 022</a>
         <a class="contact-option" href="tel:+260766988295">Call: +260 766 988 295</a>
+        <a class="contact-option" href="tel:+2600972782404">Call: +260 0972782404</a>
       </div>
     </section>
   </main>
@@ -871,12 +872,13 @@
         variants.forEach((variant) => {
           if (!variant || typeof variant !== "object") return;
           const labels = [
-            variant.size ? `Size ${variant.size}` : "",
             variant.color || "",
+            variant.size ? `Size ${variant.size}` : "",
             variant.type || ""
           ].filter(Boolean);
           if (!labels.length) return;
-          const quantity = Number.isInteger(variant.quantity) && variant.quantity >= 0 ? ` · ${variant.quantity} available` : "";
+          const quantityUnit = typeof product.quantityUnit === "string" && product.quantityUnit.trim() ? ` ${product.quantityUnit.trim()}` : "";
+          const quantity = Number.isInteger(variant.quantity) && variant.quantity >= 0 ? ` · QTY: ${variant.quantity}${quantityUnit} available` : "";
           variantList.append(makeElement("li", "", `${labels.join(" / ")}${quantity}`));
         });
         if (variantList.childElementCount) details.append(variantList);
