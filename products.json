@@ -55,18 +55,6 @@
       "image": ""
     },
     {
-      "name": "Floor Mat",
-      "category": "Mats",
-      "description": "A practical mat to make your room feel more like home",
-      "badge": "Room upgrade",
-      "price": "Ask for price",
-      "tone": "#dce1d7",
-      "emoji": "🧶",
-      "image": "",
-      "variants": [],
-      "optionsPrompt": "Ask us about available sizes, colors, and stock."
-    },
-    {
       "name": "Monk Mat",
       "category": "Mats",
       "description": "A comfortable mat for your everyday space",
