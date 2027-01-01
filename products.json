@@ -71,6 +71,18 @@
       "optionsPrompt": "Ask us about room painting rates and availability."
     },
     {
+      "name": "LED Lights",
+      "category": "Lighting",
+      "description": "Add a glow to your room or desk setup",
+      "badge": "Room upgrade",
+      "price": "Ask for price",
+      "tone": "#e8e0d0",
+      "emoji": "💡",
+      "image": "",
+      "variants": [],
+      "optionsPrompt": "Ask us about available LED light options and stock."
+    },
+    {
       "name": "Men's Perfume",
       "category": "Perfumes",
       "description": "Find a fragrance that suits your style",
